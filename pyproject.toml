@@ -1,6 +1,6 @@
 [build-system]
 requires = ["setuptools"]
-build-backend = "setuptools.build_meta"
+build-backend = "setuptools*"
 
 [project]
 requires-python = ">=3.10"
@@ -19,7 +19,7 @@ dependencies = [
     "kedro-viz>=12.3.0",
     "lightgbm>=4.6.0",
     "hyperopt>=0.2.7",
-    "setuptools<70",
+    "setuptools<79",
     "google-cloud-storage>=3.9.0",
     "pre-commit>=4.5.1",
 ]
